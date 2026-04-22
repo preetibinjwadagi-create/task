@@ -1,2 +1,8 @@
 hi
+<<<<<<< HEAD
 hello----modified by feature-2
+=======
+hello---modified by feature-1
+>>>>>>> feature-1
+==
+bye---merging feature-2 to feature-1
